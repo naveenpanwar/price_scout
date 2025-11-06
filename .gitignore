@@ -1,0 +1,6 @@
+.env
+test.db
+scraped_contentn/
+.venv/
+__pycache__/
+.idea/
